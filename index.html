@@ -841,27 +841,29 @@ footer{
 /* Photography gallery */
 .photo-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 16px;
-  margin-top: 30px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-top: 35px;
+  align-items: start;
 }
 
 .photo-grid img {
   width: 100%;
-  height: 280px;
-  object-fit: cover;
+  height: auto;
+  object-fit: contain;
   display: block;
   cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.photo-grid img:hover {
+  transform: scale(1.02);
 }
 
 @media (max-width: 768px) {
   .photo-grid {
     grid-template-columns: repeat(2, 1fr);
-    gap: 10px;
-  }
-
-  .photo-grid img {
-    height: 180px;
+    gap: 12px;
   }
 }
 </style>
@@ -1971,15 +1973,21 @@ function openWorkCard(card){
 
 function nextWork(){
 
-  const cards = getVisibleWorkCards();
+  if(currentCardIndex === -1){
+    if(currentGallery.length <= 1) return;
 
+    currentGalleryIndex =
+      (currentGalleryIndex + 1) % currentGallery.length;
+
+    lbImg.src = currentGallery[currentGalleryIndex];
+    return;
+  }
+
+  const cards = getVisibleWorkCards();
   if(cards.length <= 1) return;
 
-  currentCardIndex++;
-
-  if(currentCardIndex >= cards.length){
-    currentCardIndex = 0;
-  }
+  currentCardIndex =
+    (currentCardIndex + 1) % cards.length;
 
   loadWorkCard(cards[currentCardIndex]);
 }
@@ -1989,15 +1997,21 @@ function nextWork(){
 
 function previousWork(){
 
-  const cards = getVisibleWorkCards();
+  if(currentCardIndex === -1){
+    if(currentGallery.length <= 1) return;
 
+    currentGalleryIndex =
+      (currentGalleryIndex - 1 + currentGallery.length) % currentGallery.length;
+
+    lbImg.src = currentGallery[currentGalleryIndex];
+    return;
+  }
+
+  const cards = getVisibleWorkCards();
   if(cards.length <= 1) return;
 
-  currentCardIndex--;
-
-  if(currentCardIndex < 0){
-    currentCardIndex = cards.length - 1;
-  }
+  currentCardIndex =
+    (currentCardIndex - 1 + cards.length) % cards.length;
 
   loadWorkCard(cards[currentCardIndex]);
 }
@@ -2019,6 +2033,40 @@ document.querySelectorAll('.work-card').forEach(card => {
 
 });
 
+/* ══════════════ PHOTOGRAPHY GALLERY ══════════════ */
+
+const photographyImages = Array.from(
+  document.querySelectorAll('.photo-grid img')
+);
+
+photographyImages.forEach((img, index) => {
+
+  img.addEventListener('click', () => {
+
+    currentCardIndex = -1;
+
+    currentGallery = photographyImages.map(photo => photo.src);
+    currentGalleryIndex = index;
+
+    lbVideo.pause();
+    lbVideo.style.display = 'none';
+
+    lbImg.style.display = 'block';
+    lbImg.src = currentGallery[currentGalleryIndex];
+
+    lbTitle.textContent = '';
+    lbDesc.textContent = '';
+
+    lbImg.onclick = null;
+
+    lightbox.classList.add('open');
+    document.body.style.overflow = 'hidden';
+
+    lbImg.style.transform = 'scale(1)';
+
+  });
+
+});
 
 /* ══════════════ CLOSE LIGHTBOX ══════════════ */
 
