@@ -554,7 +554,15 @@ section{position:relative;z-index:1;padding:100px 0}
   transition:transform .4s cubic-bezier(.175,.885,.32,1.275);
 }
 #lightbox.open #lightbox-media{transform:scale(1)}
-#lightbox-info{text-align:center}
+#lightbox-info {
+  text-align: center;
+  width: 100%;
+  margin-top: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
 
 #carousel-hint {
   position: absolute;
@@ -938,7 +946,7 @@ footer{
         <div class="section-label">About Me</div>
         <div class="section-title">Hello,<br>I'm Iteoluwa.</div>
         <p>I'm a creative with an interest in exploring people, places, details and the stories that exist between them.</p>
-        <p>My work spans accross <strong>photography, film, writing and graphic design.</strong> Across these disciplines, I'm drawn to the art of inovking emotions that stay with people beyond the moment.</p>
+        <p>My work spans across <strong>photography, film, writing and graphic design.</strong> Across these disciplines, I'm drawn to the art of inovking emotions that stay with people beyond the moment.</p>
         <div class="about-stats">
           <div class="stat-card">
             <div class="stat-num">10+</div>
@@ -1561,7 +1569,7 @@ footer{
   <div id="lightbox-close">✕</div>
   <div class="lightbox-inner">
     <video id="lightbox-media" controls playsinline style="display:none"></video>
-    <img id="lightbox-img" style="max-width:85vw;max-height:80vh;border-radius:12px;border:1px solid rgba(176,38,255,.3);box-shadow:0 0 60px rgba(176,38,255,.2);transform:scale(.85);transition:transform .4s cubic-bezier(.175,.885,.32,1.275);object-fit:contain;display:none" alt="">
+    <img id="lightbox-img" style="max-width:85vw;max-height:75vh;border-radius:12px;border:1px solid rgba(176,38,255,.3);box-shadow:0 0 60px rgba(176,38,255,.2);transform:scale(.85);transition:transform .4s cubic-bezier(.175,.885,.32,1.275);object-fit:contain;display:none" alt="">
 </div>
     <div id="lightbox-info">
       <div id="lightbox-title"></div>
