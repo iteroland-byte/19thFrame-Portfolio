@@ -459,6 +459,11 @@ section{position:relative;z-index:1;padding:100px 0}
 }
 .work-back-bar.visible{display:flex}
 .back-btn{padding:10px 24px;font-size:.78rem;colour:#202020;}
+.back-btn,
+.back-btn a,
+.back-btn span {
+  color: #202020 !important;
+}
 .work-category-heading{
   font-size:1.1rem;font-weight:800;color:#202020;
 }
@@ -557,30 +562,30 @@ section{position:relative;z-index:1;padding:100px 0}
 #lightbox-info {
   text-align: center;
   width: 100%;
-  margin-top: 4px;
+  margin-top: 3px;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
 }
 
 #carousel-hint {
   position: relative;
-  margin-top: 12px;
+  margin-top: 10px;
   background: rgba(176, 38, 255, 0.15);
   border: 1px solid rgba(176, 38, 255, 0.4);
   color: #fff;
   padding: 8px 18px;
   border-radius: 30px;
-  font-size: 12px;
-  font-weight: 600;
+  font-size: 10px;
+  font-weight: 500;
   letter-spacing: 1px;
   white-space: nowrap;
   pointer-events: none;
 }
 
-#lightbox-title{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:4px}
-#lightbox-desc{font-size:.85rem;color:var(--white-dim)}
+#lightbox-title{font-size:1rem;font-weight:800;color:#fff;margin-bottom:4px}
+#lightbox-desc{font-size:.65rem;color:var(--white-dim)}
 #lightbox-close{
   position:fixed;top:24px;right:24px;
   width:44px;height:44px;border-radius:50%;
@@ -1236,7 +1241,7 @@ footer{
              "Rulla 4/4.jpg"
            ]'
            data-title="Rulla Carousel"
-           data-desc="Rulla Social Media Carousel">
+           data-desc="Rulla Social Media Carousel 4/4">
         <img class="work-media" src="Rulla 4/1.jpg" alt="Rulla Carousel">
         <div class="work-overlay">
           <div class="work-tag">Rulla</div>
@@ -1255,7 +1260,7 @@ footer{
              "Rulla 3/1e.jpg"
            ]'
            data-title="Rulla Carousel"
-           data-desc="Rulla Social Media Carousel">
+           data-desc="Rulla Social Media Carousel 4/4">
         <img class="work-media" src="Rulla 3/1a.jpg" alt="Rulla Carousel">
         <div class="work-overlay">
           <div class="work-tag">Rulla</div>
@@ -1274,7 +1279,7 @@ footer{
              "ALARHOSPS Front Cover.jpg",
              "ALARHOSPS Back Cover.jpg"
            ]'
-           data-title="ALRHOSPS Book Cover"
+           data-title="ALRHOSPS Book Cover 2/2"
            data-desc="Notebook Cover for the 13th Summit of ALARHOSPS">
 
         <img class="work-media" src="ALARHOSPS Front Cover.jpg" alt="ALRHOSPS Book Cover">
@@ -1292,7 +1297,7 @@ footer{
              "book cover 2 (1).jpg",
              "book cover 2 (2).jpg"
            ]'
-           data-title="Training Manual Book Cover"
+           data-title="Training Manual Book Cover 2/2"
            data-desc="Book Cover for Post Service Dept. Training for Retirees">
         <img class="work-media" src="book cover 2 (1).jpg" alt="Training Manual Book Cover">
         <div class="work-overlay">
@@ -1442,7 +1447,7 @@ footer{
              "my guy.jpg",
              "my guy (services).jpg"
            ]'
-           data-title="MyGuy Prime Limited"
+           data-title="MyGuy Prime Limited 2/2"
            data-desc="Service-focused social media carousel for MyGuy Prime.">
         <img class="work-media" src="my guy.jpg" alt="MyGuy Prime">
         <div class="work-overlay">
@@ -1578,7 +1583,7 @@ footer{
     </div>
 
     <!-- SWIPE HINT -->
-    <div id="carousel-hint">← Swipe →</div>
+    <div id="carousel-hint">← Tap to view slides · Swipe for next project →</div>
 
   </div>
 </div>
