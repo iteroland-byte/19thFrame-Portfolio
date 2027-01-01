@@ -63,24 +63,6 @@ body::before{
   pointer-events:none;z-index:0;opacity:.6;
 }
 
-/* ── GLOW ORBS ── */
-.glow-orb{position:fixed;border-radius:50%;pointer-events:none;z-index:0}
-.go1{width:700px;height:700px;
-  background:radial-gradient(circle,rgba(176,38,255,.42) 0%,rgba(176,38,255,.12) 40%,transparent 70%);
-  filter:blur(80px);top:-250px;left:-200px;
-  animation:drift1 10s ease-in-out infinite alternate}
-.go2{width:600px;height:600px;
-  background:radial-gradient(circle,rgba(176,38,255,.35) 0%,rgba(176,38,255,.1) 40%,transparent 70%);
-  filter:blur(80px);bottom:0;right:-150px;
-  animation:drift2 13s ease-in-out infinite alternate}
-.go3{width:400px;height:400px;
-  background:radial-gradient(circle,rgba(176,38,255,.25) 0%,transparent 70%);
-  filter:blur(60px);top:50%;left:50%;
-  transform:translate(-50%,-50%);
-  animation:drift3 18s ease-in-out infinite alternate}
-@keyframes drift1{from{transform:translate(0,0)}to{transform:translate(80px,100px)}}
-@keyframes drift2{from{transform:translate(0,0)}to{transform:translate(-80px,-60px)}}
-@keyframes drift3{from{transform:translate(-50%,-50%) scale(1)}to{transform:translate(-45%,-55%) scale(1.2)}}
 
 /* ══════════════════════════════
    INTRO / SHUTTER ANIMATION
@@ -875,12 +857,6 @@ footer{
 <div id="cursor-ring"></div>
 <canvas id="trail-canvas"></canvas>
 <div id="flash-overlay"></div>
-
-<!-- Glow orbs -->
-<div class="glow-orb go1"></div>
-<div class="glow-orb go2"></div>
-<div class="glow-orb go3"></div>
-
 
 <!-- Floating X O layer -->
 <div class="xo-layer" id="xoLayer"></div>
