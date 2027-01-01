@@ -458,9 +458,9 @@ section{position:relative;z-index:1;padding:100px 0}
   margin-bottom:32px;
 }
 .work-back-bar.visible{display:flex}
-.back-btn{padding:10px 24px;font-size:.78rem}
+.back-btn{padding:10px 24px;font-size:.78rem;colour:#202020;}
 .work-category-heading{
-  font-size:1.1rem;font-weight:800;color:#fff;
+  font-size:1.1rem;font-weight:800;color:#202020;
 }
 
 #workGrid{display:none}
@@ -565,19 +565,20 @@ section{position:relative;z-index:1;padding:100px 0}
 }
 
 #carousel-hint {
-  position: absolute;
-  bottom: 65px;
-  left: 50%;
-  transform: translateX(-50%);
-  background: rgba(0, 0, 0, 0.7);
+  position: relative;
+  margin-top: 12px;
+  background: rgba(176, 38, 255, 0.15);
+  border: 1px solid rgba(176, 38, 255, 0.4);
   color: #fff;
-  padding: 9px 16px;
-  border-radius: 20px;
+  padding: 8px 18px;
+  border-radius: 30px;
   font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
   white-space: nowrap;
-  z-index: 10;
   pointer-events: none;
 }
+
 #lightbox-title{font-size:1.2rem;font-weight:800;color:#fff;margin-bottom:4px}
 #lightbox-desc{font-size:.85rem;color:var(--white-dim)}
 #lightbox-close{
@@ -1570,11 +1571,15 @@ footer{
   <div class="lightbox-inner">
     <video id="lightbox-media" controls playsinline style="display:none"></video>
     <img id="lightbox-img" style="max-width:85vw;max-height:75vh;border-radius:12px;border:1px solid rgba(176,38,255,.3);box-shadow:0 0 60px rgba(176,38,255,.2);transform:scale(.85);transition:transform .4s cubic-bezier(.175,.885,.32,1.275);object-fit:contain;display:none" alt="">
-    
+
     <div id="lightbox-info">
       <div id="lightbox-title"></div>
       <div id="lightbox-desc"></div>
     </div>
+
+    <!-- SWIPE HINT -->
+    <div id="carousel-hint">← Swipe →</div>
+
   </div>
 </div>
 
