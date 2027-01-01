@@ -668,7 +668,7 @@ footer{
    FLOATING X & O LETTERS
 ══════════════════════════════ */
 .xo-letter {
-  position: absolute;
+  position: fixed;
   font-family: 'Poppins', sans-serif;
   font-weight: 900;
   color: #00000081;
@@ -882,7 +882,7 @@ footer{
   <a href="#" class="nav-logo"><span class="w">19th</span><span class="p">Frame</span></a>
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
-    <li><a href="#photgraphy">Photography</a></li>
+    <li><a href="#photography">Photography</a></li>
     <li><a href="#design">Design</a></li>
     <li><a href="#film">Film</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -1008,10 +1008,16 @@ footer{
       <div class="photo-grid">
     <img src="pic c.jpeg" alt="">
     <img src="pic e.jpeg" alt="">
+    <img src="pic i.jpg" alt="">
+    <img src="pic h.jpg" alt="">
+    <img src="pic g.jpg" alt="">
     <img src="pic f.jpeg" alt="">
+    <img src="pic j.jpg" alt="">
+    <img src="pic k.jpg" alt="">
     <img src="pic d.jpg" alt="">
     <img src="pic a.jpeg" alt="">
     <img src="pic b.jpeg" alt="">
+    <img src="pic l.jpg" alt="">
     </div>
   </div><!-- /photography-grid -->
  </div>
@@ -1528,7 +1534,7 @@ footer{
 <section id="contact" class="contact-section">
   <div class="section-label reveal">Let's Create</div>
   <div class="section-title reveal">Ready to make<br><span style="color:var(--neon-purple)">something great?</span></div>
-  <div class="section-sub reveal">Whether it's a flyer, a full motion reel, or a brand refresh — let's talk about it.</div>
+  <div class="section-sub reveal">Whether it's a photoshoot, flyer, or brand design — let's talk about it.</div>
   <div class="contact-btns reveal">
     <a href="https://wa.me/2348126281239" target="_blank" class="btn btn-purple">
       <span>💬</span> Chat on WhatsApp
@@ -2153,8 +2159,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
 (function(){
   const layer = document.getElementById('xoLayer');
   const letters = [];
-  const chars = ['X','O','X','O','X','O','X','O'];
-  const sizes = [28,40,22,50,32,18,44,26];
+  const chars = ['X','O','X','O','X','O','X','O','X','O'];
+  const sizes = [28,40,22,50,32,18,44,26,28,30];
 
   chars.forEach((char, i) => {
     const el = document.createElement('span');
