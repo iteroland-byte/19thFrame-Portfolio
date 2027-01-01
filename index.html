@@ -238,13 +238,8 @@ nav.visible{transform:translateY(0)}
 .hero-brand .w{color:#202020;text-shadow:0 0 40px rgba(255,255,255,.1)}
 .hero-brand .p{
   color:rgb(136, 0, 214);
-  text-shadow:0 0 5px rgb(26, 24, 27);
+  text-shadow:none;
   display:inline-block;
-  animation:pulseGlow 4s ease-in-out infinite;
-}
-@keyframes pulseGlow{
-  0%,100%{text-shadow:0 0 30px rgba(176,38,255,1),0 0 80px rgba(176,38,255,.6)}
-  50%{text-shadow:0 0 50px rgba(176,38,255,1),0 0 120px rgba(176,38,255,.8),0 0 200px rgba(176,38,255,.3)}
 }
 .hero-name{
   font-size:clamp(.9rem,2vw,1.2rem);font-weight:400;
@@ -672,21 +667,21 @@ footer{
 /* ══════════════════════════════
    FLOATING X & O LETTERS
 ══════════════════════════════ */
-.xo-layer{
-  position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
-}
-.xo-letter{
-  position:absolute;
-  font-family:'Poppins',sans-serif;
-  font-weight:900;
-  color:rgb(2, 2, 2);
-  text-shadow: 0 0 15px rgba(160, 0, 252, 0.25),0 0 24px rgba(160, 0, 252, 0.25);
-  pointer-events:none;
-  cursor:default;
-  user-select:none;
-  transition:none;
-  will-change:transform;
-  line-height:1;
+.xo-letter {
+  position: absolute;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 900;
+  color: #000000;
+  opacity: 1;
+  text-shadow:
+    0 0 12px rgba(160, 0, 252, 0.35),
+    0 0 24px rgba(160, 0, 252, 0.18);
+  pointer-events: none;
+  cursor: default;
+  user-select: none;
+  transition: none;
+  will-change: transform;
+  line-height: 1;
 }
 
 /* ══════════════════════════════
