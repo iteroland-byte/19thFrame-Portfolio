@@ -223,7 +223,7 @@ nav.visible{transform:translateY(0)}
 .hero-eyebrow{
   display:inline-block;
   font-size:10px;font-weight:700;letter-spacing:4px;text-transform:uppercase;
-  color:var(--purple);
+  color:var(--text-dark);
   border:1px solid var(--border);background:var(--neon-purple-faint);
   padding:6px 20px;border-radius:100px;
   margin-bottom:32px;
@@ -320,12 +320,12 @@ nav.visible{transform:translateY(0)}
 .ticker-wrap{
   overflow:hidden;
   border-top:1px solid var(--border);border-bottom:1px solid var(--border);
-  padding:14px 0;background:rgba(32, 1, 50, 0.3);
+  padding:14px 0;background:rgb(0, 0, 0);
   position:relative;z-index:1;
 }
 .ticker-track{display:flex;gap:60px;width:max-content;animation:ticker 25s linear infinite}
 .ticker-item{font-size:.75rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--neon-purple);white-space:nowrap}
-.ticker-dot{color:rgba(32, 1, 50, 0.3)}
+.ticker-dot{color:rgba(87, 0, 138, 0.491)}
 @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ══════════════════════════════
@@ -633,6 +633,7 @@ section{position:relative;z-index:1;padding:100px 0}
 footer{
   border-top:1px solid rgba(176,38,255,.12);
   padding:28px 24px;
+  background:rgba(45,45,45,.88)
   display:flex;align-items:center;justify-content:space-between;
   flex-wrap:wrap;gap:16px;
   position:relative;z-index:1;
@@ -2165,7 +2166,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{
     const y = 8 + Math.random() * 84;
     el.style.left = x + 'vw';
     el.style.top  = y + 'vh';
-    el.style.opacity = (0.12 + Math.random() * 0.18).toFixed(2);
+    el.style.opacity = (0.85 + Math.random() * 0.15).toFixed(2);
     layer.appendChild(el);
 
     const speed = 0.08 + Math.random() * 0.10;
