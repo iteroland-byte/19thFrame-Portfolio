@@ -235,7 +235,7 @@ nav.visible{transform:translateY(0)}
   margin-bottom:20px;
   opacity:0;animation:fadeUp .7s .2s ease forwards;
 }
-.hero-brand .w{color:#fff;text-shadow:0 0 40px rgba(255,255,255,.1)}
+.hero-brand .w{color:#202020;text-shadow:0 0 40px rgba(255,255,255,.1)}
 .hero-brand .p{
   color:var(--neon-purple);
   text-shadow:0 0 30px rgba(176,38,255,1),0 0 80px rgba(176,38,255,.6),0 0 160px rgba(176,38,255,.2);
@@ -248,19 +248,19 @@ nav.visible{transform:translateY(0)}
 }
 .hero-name{
   font-size:clamp(.9rem,2vw,1.2rem);font-weight:400;
-  color:var(--white-dim);letter-spacing:4px;text-transform:uppercase;
+  color:#202020;letter-spacing:4px;text-transform:uppercase;
   margin-bottom:12px;
   opacity:0;animation:fadeUp .7s .3s ease forwards;
 }
 .hero-tagline{
   font-size:clamp(1.1rem,2.5vw,1.7rem);font-weight:700;
-  color:#fff;max-width:600px;
+  color:#202020;max-width:600px;
   text-shadow:0 0 20px rgba(176,38,255,.3);
   margin-bottom:16px;
   opacity:0;animation:fadeUp .7s .4s ease forwards;
 }
 .hero-sub{
-  font-size:.95rem;color:var(--white-dim);max-width:480px;
+  font-size:.95rem;color:#202020;max-width:480px;
   margin-bottom:40px;
   opacity:0;animation:fadeUp .7s .5s ease forwards;
 }
@@ -310,13 +310,13 @@ nav.visible{transform:translateY(0)}
 }
 .filmstrip-hole{
   min-width:30px;height:40px;
-  border-right:1px solid rgba(176,38,255,.3);
+  border-right:1px solid rgba(32, 1, 50, 0.3);
   position:relative;flex:1;
 }
 .filmstrip-hole::before{
   content:'';position:absolute;top:50%;left:50%;
   transform:translate(-50%,-50%);
-  width:10px;height:16px;background:rgba(176,38,255,.4);border-radius:2px;
+  width:10px;height:16px;background:rgba(32, 1, 50, 0.3);border-radius:2px;
 }
 
 /* ══════════════════════════════
@@ -325,12 +325,12 @@ nav.visible{transform:translateY(0)}
 .ticker-wrap{
   overflow:hidden;
   border-top:1px solid var(--border);border-bottom:1px solid var(--border);
-  padding:14px 0;background:var(--neon-purple-faint);
+  padding:14px 0;background:var(--black);
   position:relative;z-index:1;
 }
 .ticker-track{display:flex;gap:60px;width:max-content;animation:ticker 25s linear infinite}
 .ticker-item{font-size:.75rem;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--neon-purple);white-space:nowrap}
-.ticker-dot{color:rgba(176,38,255,.4)}
+.ticker-dot{color:rgba(32, 1, 50, 0.3)}
 @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 
 /* ══════════════════════════════
@@ -344,7 +344,7 @@ section{position:relative;z-index:1;padding:100px 0}
 }
 .section-title{
   font-size:clamp(1.8rem,4vw,3rem);font-weight:900;
-  color:#fff;line-height:1.05;letter-spacing:-1px;
+  color:#202020;line-height:1.05;letter-spacing:-1px;
   text-shadow:0 0 20px rgba(176,38,255,.4);
   margin-bottom:12px;
 }
@@ -904,8 +904,7 @@ footer{
   <div class="hero-tagline">I see the world in frames</div>
   <div class="hero-sub">And find stories worth keeping in them.</div>
   <div class="hero-btns">
-    <a href="#work" class="btn btn-purple">View My Work ↓</a>
-    <a href="pricing.html" target="_blank" class="btn btn-outline">View Graphics Rate Card ↗</a>
+    <a href="#photography" class="btn btn-purple">View My Work ↓</a>
   </div>
   <div class="scroll-hint">
     <div class="scroll-line"></div>
@@ -1538,9 +1537,6 @@ footer{
   <div class="contact-btns reveal">
     <a href="https://wa.me/2348126281239" target="_blank" class="btn btn-purple">
       <span>💬</span> Chat on WhatsApp
-    </a>
-    <a href="pricing.html" target="_blank" class="btn btn-outline">
-      View Rate Card ↗
     </a>
   </div>
   <div class="contact-info reveal">
